@@ -1,0 +1,154 @@
+Base	Pronunciation	Second form	Second Form Pronunciation	Part Participle	Third Form Pronunciation	Hindi Meaning	Verb
+abide	अबाइड	abided/abode	अबाइडिड / अबोड	abided/abode	अबाइडिड / अबोड	पालन करना / सहना	abide
+arise	अराइज़	arose	अरोज़	arisen	अरिजन	उत्पन्न होना	arise
+awake	अवेक	awaked/awoke	अवेक्ड / अवोक	awoken	अवोकन	जागना	awake
+be	बी	was/were	वॉज़ / वर	been	बीन	होना	be
+bear	बेयर	bore	बोर	born	बॉर्न	सहना / जन्म देना	bear
+beat	बीट	beat	बीट	beaten	बीटन	पीटना / हराना	beat
+become	बिकम	became	बिकेम	become	बिकम	बनना	become
+befall	बिफॉल	befell	बिफेल	befallen	बिफॉलन	घटित होना	befall
+beget	बिगेट	begot	बिगॉट	begotten	बिगॉटन	उत्पन्न करना	beget
+begin	बिगिन	began	बिगैन	begun	बिगन	शुरू करना	begin
+behold	बिहोल्ड	beheld	बिहेल्ड	beheld	बिहेल्ड	देखना	behold
+bend	बेंड	bent	बेंट	bent	बेंट	मोड़ना / झुकना	bend
+bereave	बिरीव	bereft	बिरीफ्ट	bereft	बिरीफ्ट	वंचित करना	bereave
+beseech	बिसीच	besought	बिसॉट	besought	बिसॉट	विनती करना	beseech
+beset	बिसेट	beset	बिसेट	beset	बिसेट	घेर लेना	beset
+bespeak	बिस्पीक	bespoke	बिस्पोक	bespoken	बिस्पोकन	संकेत देना	bespeak
+bestride	बिस्ट्राइड	bestrode	बिस्ट्रोड	bestridden	बिस्ट्रिडन	पैर फैलाकर बैठना	bestride
+bid	बिड	bade/bid	बेड / बिड	bidden/bid	बिडन / बिड	आदेश देना / बोली लगाना	bid
+bind	बाइंड	bound	बाउंड	bound	बाउंड	बाँधना	bind
+bite	बाइट	bit	बिट	bitten	बिटन	काटना	bite
+bleed	ब्लीड	bled	ब्लेड	bled	블ेड	खून बहना	bleed
+blow	ब्लो	blew	ब्लू	blown	ब्लोन	फूँक मारना / बहना	blow
+break	ब्रेक	broke	ब्रोक	broken	ब्रोकन	तोड़ना	break
+breed	ब्रीड	bred	ब्रेड	bred	ब्रेड	पालन करना / पैदा करना	breed
+bring	ब्रिंग	brought	ब्रॉट	brought	ब्रॉट	लाना	bring
+broadcast	ब्रॉडकास्ट	broadcast(ed)	ब्रॉडकास्ट	broadcast(ed)	ब्रॉडकास्ट	प्रसारण करना	broadcast
+build	बिल्ड	built	बिल्ट	built	बिल्ट	बनाना	build
+burst	बर्स्ट	burst	बर्स्ट	burst	बर्स्ट	फटना	burst
+buy	बाय	bought	बॉट	bought	बॉट	खरीदना	buy
+catch	कैच	caught	कॉट	caught	कॉट	पकड़ना	catch
+choose	चूज़	chose	चोज़	chosen	चोजन	चुनना	choose
+cling	क्लिंग	clung	क्लंग	clung	क्लंग	चिपकना	cling
+come	कम	came	केम	come	कम	आना	come
+creep	क्रीप	crept	क्रेप्ट	crept	क्रेप्ट	रेंगना	creep
+deal	डील	dealt	डेल्ट	dealt	डेल्ट	व्यवहार करना	deal
+dig	डिग	dug	डग	dug	डग	खोदना	dig
+do	डू	did	डिड	done	डन	करना	do
+draw	ड्रॉ	drew	ड्रू	drawn	ड्रॉन	खींचना	draw
+drink	ड्रिंक	drank	ड्रैंक	drunk	ड्रंक	पीना	drink
+drive	ड्राइव	drove	ड्रोव	driven	ड्रिवन	चलाना	drive
+dwell	ड्वेल	dwelled/dwelt	ड्वेल्ड / ड्वेल्ट	dwelled/dwelt	ड्वेल्ड / ड्वेल्ट	निवास करना	dwell
+eat	ईट	ate	एट	eaten	ईटन	खाना	eat
+interweave	इंटरवीव	interwove	इंटरवोव	interwoven	इंटरवोवन	आपस में बुनना	interweave
+fall	फॉल	fell	फेल	fallen	फॉलन	गिरना	fall
+feed	फीड	fed	फेड	fed	फेड	खिलाना	feed
+feel	फील	felt	फेल्ट	felt	फेल्ट	महसूस करना	feel
+fight	फाइट	fought	फॉट	fought	फॉट	लड़ना	fight
+find	फाइंड	found	फाउंड	found	फाउंड	ढूँढना	find
+flee	फ्ली	fled	फ्लेड	fled	फ्लेड	भागना	flee
+fling	फ्लिंग	flung	फ्लंग	flung	फ्लंग	जोर से फेंकना	fling
+fly	फ्लाय	flew	फ्लू	flown	फ्लोन	उड़ना	fly
+forbid	फॉरबिड	forbad(e)	फॉरबैड	forbidden	फॉरबिडन	मना करना	forbid
+forget	फॉरगेट	forgot	फॉरगॉट	forgotten	फॉरगॉटन	भूलना	forget
+forgive	फॉरगिव	forgave	फॉरगेव	forgiven	फॉरगिवन	माफ करना	forgive
+forsake	फॉरसेक	forsook	फॉरसुक	forsaken	फॉरसेकन	त्याग देना	forsake
+foresee	फॉरसी	foresaw	फॉरसॉ	foreseen	फॉरसीन	पूर्वानुमान लगाना	foresee
+foretell	फॉरटेल	foretold	फॉरटोल्ड	foretold	फॉरटोल्ड	भविष्यवाणी करना	foretell
+freeze	फ्रीज़	froze	फ्रोज़	frozen	फ्रोजन	जमना	freeze
+get	गेट	got	गॉट	got	गॉट	पाना	get
+give	गिव	gave	गेव	given	गिवन	देना	give
+go	गो	went	वेंट	gone	गॉन	जाना	go
+grind	ग्राइंड	ground	ग्राउंड	ground	ग्राउंड	पीसना	grind
+grow	ग्रो	grew	ग्रू	grown	ग्रोन	बढ़ना	grow
+hang	हैंग	hanged/hung	हैंग्ड / हंग	hanged/hung	हैंग्ड / हंग	लटकाना	hang
+have	हैव	had	हैड	had	हैड	रखना / होना	have
+hear	हियर	heard	हर्ड	heard	हर्ड	सुनना	hear
+hide	हाइड	hid	हिड	hidden	हिडन	छिपाना	hide
+hold	होल्ड	held	हेल्ड	held	हेल्ड	पकड़ना	hold
+hurt	हर्ट	hurt	हर्ट	hurt	हर्ट	चोट पहुँचाना	hurt
+keep	कीप	kept	केप्ट	kept	केप्ट	रखना	keep
+kneel	नील	knelt	नेल्ट	knelt	नेल्ट	घुटने टेकना	kneel
+know	नो	knew	न्यू	known	नोन	जानना	know
+lay	ले	laid	लेड	laid	लेड	रखना	lay
+lead	लीड	led	लेड	led	लेड	नेतृत्व करना	lead
+lean	लीन	leaned/leant	लीन्ड / लेन्ट	leaned/leant	लीन्ड / लेन्ट	झुकना	lean
+leap	लीप	leapt	लेप्ट	leapt	लेप्ट	छलांग लगाना	leap
+learn	लर्न	learned/learnt	लर्न्ड / लर्न्ट	learned/learnt	लर्न्ड / लर्न्ट	सीखना	learn
+leave	लीव	left	लेफ्ट	left	लेफ्ट	छोड़ना	leave
+lend	लेंड	lent	लेन्ट	lent	लेन्ट	उधार देना	lend
+lose	लूज़	lost	लॉस्ट	lost	लॉस्ट	खोना	lose
+make	मेक	made	मेड	made	मेड	बनाना	make
+mean	मीन	meant	मेंट	meant	मेंट	मतलब होना	mean
+meet	मीट	met	मेट	met	मेट	मिलना	meet
+pay	पे	paid	पेड	paid	पेड	भुगतान करना	pay
+mistake	मिस्टेक	mistook	मिस्टुक	mistaken	मिस्टेकन	गलती करना	mistake
+overhear	ओवरहियर	overheard	ओवरहर्ड	overheard	ओवरहर्ड	अनजाने में सुन लेना	overhear
+oversleep	ओवरस्लीप	overslept	ओवरस्लेप्ट	overslept	ओवरस्लेप्ट	ज्यादा सो जाना	oversleep
+ride	राइड	rode	रोड	ridden	रिडन	सवारी करना	ride
+ring	रिंग	rang	रैंग	rung	रंग	घंटी बजना	ring
+rise	राइज़	rose	रोज़	risen	रिजन	उठना	rise
+run	रन	ran	रैन	run	रन	दौड़ना	run
+say	से	said	सेड	said	सेड	कहना	say
+see	सी	saw	सॉ	seen	सीन	देखना	see
+seek	सीक	sought	सॉट	sought	सॉट	खोज करना	seek
+sell	सेल	sold	सोल्ड	sold	सोल्ड	बेचना	sell
+send	सेंड	sent	सेंट	sent	सेंट	भेजना	send
+shake	शेक	shook	शुक	shaken	शेकन	हिलाना	shake
+shine	शाइन	shone	शोन	shone	शोन	चमकना	shine
+shoot	शूट	shot	शॉट	shot	शॉट	गोली चलाना	shoot
+show	शो	showed	शोड	shown	शोन	दिखाना	show
+shrink	श्रिंक	shrank	श्रैंक	shrunk	श्रंक	सिकुड़ना	shrink
+shrive	श्राइव	shrove	श्रोव	shriven	श्रिवन	पाप स्वीकार करना	shrive
+sing	सिंग	sang	सैंग	sung	संग	गाना	sing
+sink	सिंक	sank	सैंक	sunk	संक	डूबना	sink
+sit	सिट	sat	सैट	sat	सैट	बैठना	sit
+slay	स्ले	slew	स्लू	slain	स्लेन	मार डालना	slay
+sleep	स्लीप	slept	स्लेप्ट	slept	स्लेप्ट	सोना	sleep
+slide	स्लाइड	slid	स्लिड	slid	स्लिड	फिसलना	slide
+sling	स्लिंग	slung	स्लंग	slung	स्लंग	फेंकना	sling
+slink	स्लिंक	slunk	स्लंक	slunk	स्लंक	दबे पाँव चलना	slink
+slit	स्लिट	slit	स्लिट	slit	स्लिट	चीरना	slit
+smell	स्मेल	smelled/smelt	स्मेल्ड / स्मेल्ट	smelled/smelt	स्मेल्ड / स्मेल्ट	सूँघना	smell
+smite	स्माइट	smote	स्मोट	smitten	स्मिटन	जोर से मारना	smite
+speak	स्पीक	spoke	स्पोक	spoken	स्पोकन	बोलना	speak
+speed	स्पीड	speeded/sped	स्पीडिड / स्पेड	speeded/sped	स्पीडिड / स्पेड	तेजी से चलना	speed
+spend	स्पेंड	spent	स्पेंट	spent	स्पेंट	खर्च करना	spend
+spin	स्पिन	spun	स्पन	spun	स्पन	घूमना	spin
+spit	स्पिट	spat	स्पैट	spat	स्पैट	थूकना	spit
+spoil	स्पॉइल	spoiled/spoilt	स्पॉइल्ड / स्पॉइल्ट	spoiled/spoilt	स्पॉइल्ड / स्पॉइल्ट	खराब करना	spoil
+spring	स्प्रिंग	sprang	स्प्रैंग	sprung	स्प्रंग	उछलना	spring
+stand	स्टैंड	stood	स्टुड	stood	स्टुड	खड़ा होना	stand
+steal	स्टील	stole	स्टोल	stolen	स्टोलन	चोरी करना	steal
+stick	स्टिक	stuck	स्टक	stuck	स्टक	चिपकना	stick
+sting	स्टिंग	stung	स्टंग	stung	स्टंग	डंक मारना	sting
+stink	स्टिंक	stank	स्टैंक	stunk	स्टंक	बदबू आना	stink
+stride	स्ट्राइड	strode	स्ट्रोड	stridden	स्ट्रिडन	लंबे कदम चलना	stride
+strike	स्ट्राइक	struck	स्ट्रक	struck	स्ट्रक	प्रहार करना	strike
+string	स्ट्राइव	strung	स्ट्रंग	strung	स्ट्रंग	प्रयास करना	string
+strive	स्ट्राइव	strove	स्ट्रोव	striven	स्ट्रिवन	प्रयास करना	strive
+swear	स्वेयर	swore	स्वोर	sworn	स्वॉर्न	कसम खाना	swear
+sweep	स्वीप	swept	स्वेप्ट	swept	स्वेप्ट	झाड़ू लगाना	sweep
+swim	स्विम	swam	स्वैम	swum	स्वम	तैरना	swim
+swing	स्विंग	swung	स्वंग	swung	स्वंग	झूलना	swing
+take	टेक	took	टुक	taken	टेकन	लेना	take
+teach	टीच	taught	टॉट	taught	टॉट	सिखाना	teach
+tear	टेयर	tore	टोर	torn	टॉर्न	फाड़ना	tear
+tell	टेल	told	टोल्ड	told	टोल्ड	बताना	tell
+think	थिंक	thought	थॉट	thought	थॉट	सोचना	think
+throw	थ्रो	threw	थ्रू	thrown	थ्रोन	फेंकना	throw
+tread	ट्रैड	treaded/trod	ट्रॉड	trodden	ट्रॉडन	पैर रखना	tread
+understand	अंडरस्टैंड	understood	अंडरस्टुड	understood	अंडरस्टुड	समझना	understand
+undertake	अंडरटेक	undertook	अंडरटुक	undertaken	अंडरटेकन	जिम्मेदारी लेना	undertake
+undo	अनडू	undid	अनडिड	undone	अनडन	खोलना / रद्द करना	undo
+wake	वेक	woke	वोक	woken	वोकन	जगाना / जागना	wake
+wear	वेयर	wore	वोर	worn	वॉर्न	पहनना	wear
+weave	वीव	wove	वोव	woven	वोवन	बुनना	weave
+weep	वीप	wept	वेप्ट	wept	वेप्ट	रोना	weep
+win	विन	won	वन	won	वन	जीतना	win
+wind	वाइंड	wound	वाउंड	wound	वाउंड	लपेटना	wind
+withdraw	विदड्रॉ	withdrew	विदड्रू	withdrawn	विदड्रॉन	वापस लेना	withdraw
+withstand	विदस्टैंड	withstood	विदस्टुड	withstood	विदस्टुड	सामना करना	withstand
+wring	रिंग	wrung	रन्ग	wrung	रन्ग	मरोड़ना	wring
+write	राइट	wrote	रोट	written	रिटन	लिखना	write
